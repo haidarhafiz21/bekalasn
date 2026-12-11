@@ -1,7 +1,7 @@
-/* BekalASN 4abc0a1097 — simpan file aplikasi agar bisa dipakai offline */
-const CACHE = 'bekalasn-4abc0a1097';
+/* BekalASN ae835300b1 — simpan file aplikasi agar bisa dipakai offline */
+const CACHE = 'bekalasn-ae835300b1';
 const FONT = 'bekalasn-font';
-const FILES = ["./","index.html","manifest.webmanifest","assets/css/style.css?v=4abc0a1097","assets/js/data/config.js?v=4abc0a1097","assets/js/vendor/ed25519-verify.js?v=4abc0a1097","assets/js/app.js?v=4abc0a1097","assets/js/quiz.js?v=4abc0a1097","assets/js/pages.js?v=4abc0a1097","assets/js/laporan.js?v=4abc0a1097","assets/js/pwa.js?v=4abc0a1097","assets/icons/icon-32.png","assets/icons/icon-192.png","assets/icons/icon-512.png","assets/icons/icon-maskable-512.png","assets/icons/apple-touch-icon.png","assets/js/gerbang.js?v=4abc0a1097","assets/js/konten.js?v=4abc0a1097"];
+const FILES = ["./","index.html","manifest.webmanifest","assets/css/style.css?v=ae835300b1","assets/js/data/config.js?v=ae835300b1","assets/js/vendor/ed25519-verify.js?v=ae835300b1","assets/js/app.js?v=ae835300b1","assets/js/quiz.js?v=ae835300b1","assets/js/pages.js?v=ae835300b1","assets/js/laporan.js?v=ae835300b1","assets/js/pwa.js?v=ae835300b1","assets/icons/icon-32.png","assets/icons/icon-192.png","assets/icons/icon-512.png","assets/icons/icon-maskable-512.png","assets/icons/apple-touch-icon.png","assets/js/gerbang.js?v=ae835300b1","assets/js/konten.js?v=ae835300b1"];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((u) => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
